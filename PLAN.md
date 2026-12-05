@@ -22,6 +22,8 @@ Style: a third-person camera behind a low-poly character, a flat-colour stylized
 
 Unlike hoone, you run on foot instead of driving.
 
+**Scene look and data:** all visual style, datasets and the campus-modelling plan live in **[designscene.md](designscene.md)**. That includes what uoftsimulator.com used, and the "playful real" style we're going for.
+
 ---
 
 ## 2. Tech stack
@@ -191,6 +193,7 @@ Start each one as rough boxes and cylinders that only need the right silhouette,
 | M1 ✅ | Campus in game | The OSM campus loads and you can walk around it without clipping through buildings |
 | M2 | Game loop | Timer, start/goal trigger, HUD and win/lose screens work end to end |
 | M3 | Obstacles and pickups | Crowds, bikes, streetcar and coffee are in |
+| M1.5 | Playful real campus | The steps in [designscene.md](designscene.md) §5: Toronto massing, colours, roofs, windows, trees |
 | M4 | Landmarks and polish | The 6 landmarks are modelled; lighting, sound and a title screen are done |
 | M5 | Ship it | Deployed to a public URL to share with friends |
 
